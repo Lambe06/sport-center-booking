@@ -5,7 +5,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 
-@Entity
+@Entity //the definition of what is a Court
 public class Court {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
