@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Center - Book a Court</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav class="navbar">
+        <span class="brand">🏟️ Sport Center</span>
+        <div class="nav-links">
+            <a href="index.html" class="active">Client View (Book a Court)</a>
+            <a href="admin.html">Admin Panel</a>
+        </div>
+    </nav>
+
+    <main>
+        
+        <section class="card">
+            <h2>Book a Court</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="courtSelect">Select Court</label>
+                    <select id="courtSelect" required>
+                        <option value="" disabled selected>-- Choose a court --</option>
+                      
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerName">Your Full Name</label>
+                    <input type="text" id="customerName" placeholder="e.g. Marco Rossi" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingDate">Date</label>
+                    <input type="date" id="bookingDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="startTime">Start Time</label>
+                    <input type="time" id="startTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="endTime">End Time</label>
+                    <input type="time" id="endTime" required>
+                </div>
+
+                <button type="submit">Confirm Booking</button>
+            </form>
+        </section>
+
+       
+            <h2>Our Courts & Rates</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Sport</th>
+                        <th>Surface</th>
+                        <th>Price/h</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody id="clientCourtsTableBody">
+                    
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    
+    <script src="app.js"></script>
+</body>
+</html>
