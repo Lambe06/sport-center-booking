@@ -7,7 +7,7 @@ try {
     const courts = await response.json(); //trasform in json
 
     const courtSelect = document.getElementById('courtSelect');
-    const tableBody = document.getElementById('clientsCourtsTableBody');
+    const tableBody = document.getElementById('clientCourtsTableBody');
 
 
         tableBody.innerHTML = '';
