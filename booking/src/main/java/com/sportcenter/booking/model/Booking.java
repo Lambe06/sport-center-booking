@@ -3,12 +3,17 @@ package com.sportcenter.booking.model;
 import java.time.LocalDate;
 import java.time.LocalTime;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
+
+
+
 
 @Entity
 public class Booking {
@@ -22,10 +27,18 @@ public class Booking {
     @JoinColumn(name = "court_id", nullable = false)
     private Court court;
 
-    private String customerName;
+    @JsonFormat(pattern = "yyyy-MM-dd")
     private LocalDate bookingDate;
+
+    @JsonFormat(pattern = "HH:mm")
     private LocalTime startTime;
+
+    @JsonFormat(pattern = "HH:mm")
     private LocalTime endTime;
+
+
+    private String customerName;
+    
 
     public Booking() {
     }
